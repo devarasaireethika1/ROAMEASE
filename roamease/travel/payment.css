@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-image: url("images/bg2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* MAIN CONTAINER */
+.payment-container {
+    width: 900px;
+    background-color: rgba(255,255,255,0.96);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+/* SPLIT LAYOUT */
+.payment-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* LEFT SECTION */
+.left-section {
+    flex: 1;
+}
+
+/* RIGHT SECTION */
+.right-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* BOOKING SUMMARY */
+.booking-summary {
+    background-color: #f8fafc;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: left;
+    border: 1px solid #e2e8f0;
+}
+
+.booking-summary h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.booking-summary p {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #475569;
+    font-weight: 500;
+}
+
+#summaryTotal {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    border-top: 1px dashed #cbd5e1;
+    padding-top: 10px;
+    margin-top: 12px;
+}
+
+/* OFFERS */
+.offers {
+    background-color: #f8fafc;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+    border: 1px solid #e2e8f0;
+}
+
+.offers h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.offers p {
+    margin: 8px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: blueviolet;
+}
+
+/* COUPON SECTION */
+.coupon-section {
+    display: flex;
+    gap: 10px;
+}
+
+.coupon-section input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 15px;
+    background: white;
+}
+
+.coupon-section input:focus {
+    outline: none;
+    border-color: blueviolet;
+}
+
+.coupon-section button {
+    width: auto;
+    padding: 12px 24px;
+}
+
+/* PAYMENT OPTIONS */
+.payment-options {
+    background-color: #f8fafc;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+    font-size: 16px;
+    border: 1px solid #e2e8f0;
+}
+
+.payment-options label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #334155;
+    transition: color 0.2s ease;
+}
+
+.payment-options label:hover {
+    color: blueviolet;
+}
+
+.payment-options input[type="radio"] {
+    margin: 0;
+    width: 18px;
+    height: 18px;
+    accent-color: blueviolet;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #0f172a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: blueviolet;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(138, 43, 226, 0.15);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .payment-layout {
+        flex-direction: column;
+    }
+    .payment-container {
+        width: 100%;
+        padding: 24px;
+    }
+}
+
+/* PAYMENT DETAILS */
+#paymentDetails {
+    background-color: #f8fafc;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+#paymentDetails h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+/* QR IMAGE */
+.qr-image {
+    width: 150px;
+    height: 150px;
+    margin: 10px auto 0;
+    display: block;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+/* PAYMENT INPUTS */
+.payment-input {
+    width: 100%;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 15px;
+    box-sizing: border-box;
+    background-color: white;
+    transition: all 0.2s ease;
+}
+
+.payment-input:focus {
+    outline: none;
+    border-color: blueviolet;
+    box-shadow: 0 0 0 3px rgba(138, 43, 226, 0.1);
+}
+
+/* SELECT BOX */
+select.payment-input {
+    background-color: white;
+    cursor: pointer;
+}
+
+/* LOADER */
+#loader {
+    margin-bottom: 15px;
+    padding: 16px;
+    background-color: #fdf4ff;
+    border: 1px solid #f5d0fe;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    color: blueviolet;
+    font-size: 14px;
+    animation: blink 1s infinite;
+}
+
+/* BLINK ANIMATION */
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.6;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.retry-btn {
+  margin-top: 10px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ef4444;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.retry-btn:hover {
+  background-color: #dc2626;
+}
